@@ -1,26 +1,189 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
 @import "tailwindcss";
-
 :root {
-  --background: #ffffff;
+  --background: #11071f;
   --foreground: #171717;
+  --background-nav: #1a0b2e;
 }
 
+* {
+  font-family: "Nunito", sans-serif;
+}
+/* 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
+} */
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  background-color: var(--background-nav);
+}
+
+.nav-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin: 0;
+  list-style: none;
+}
+
+.right {
+  display: flex;
+  gap: 50px;
+  margin-right: 100px;
+}
+
+.navbar h1 {
+  margin-left: 200px;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  padding: 5px 10px;
+}
+
+.main-content {
+  background: var(--background);
+}
+
+.content {
+  height: auto;
+  margin-top: -20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.left-main {
+  position: relative;
+  width: 500px;
+  height: 500px;
+  /* Area mouse tracking diperluas dengan pseudo-element */
+}
+
+.left-main::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  left: -100px;
+  right: -500px; /* Extend ke kanan untuk cover area text */
+  bottom: -100px;
+  pointer-events: auto;
+  z-index: -1;
+}
+
+.right-main {
+  padding-bottom: 50px;
+}
+
+.right-main h3 {
+  color: white;
+}
+
+.right-main .title {
+  color: white;
+  margin-top: 40px;
+}
+
+.right-main h1 {
+  color: white;
+  font-size: 40px;
+}
+
+.highlighted-text {
+  position: relative;
+  color: #b467ff;
+}
+
+.bentuk_oval {
+  position: absolute;
+  bottom: 10px;
+}
+
+.button-group {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.button-group .btn-hire-me {
+  background: linear-gradient(180deg, #b467ff, #30005f);
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 30px;
+  width: 104px;
+  justify-content: center;
+}
+
+.button-group .btn-cv {
+  background-color: #ffffff;
+  color: #522d86;
+  border: none;
+
+  font-size: 16px;
+  border-radius: 10px;
+  height: 30px;
+  width: 104px;
+  cursor: pointer;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 400;
+}
+
+.deskription {
+  color: white;
+  display: flex;
+  justify-content: center;
+  font-size: 14px;
+  margin-right: 140px;
+  margin-top: -50px;
+}
+
+.description2 {
+  color: white;
+  display: flex;
+  justify-content: center;
+  margin-right: 30px;
+  font-size: 14px;
+}
+
+.about-me {
+  height: 100vh;
+  background: var(--background);
+}
+
+.about-me h1 {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+  padding: 20px;
+  margin-right: 300px;
 }
